@@ -1,4 +1,4 @@
-# Bienvenue dans mon rendu d'exercice
+# Bienvenue dans Task Simulator
 
 Ceci est un projet [Expo](https://expo.dev) créé avec [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
